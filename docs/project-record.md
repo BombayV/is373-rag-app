@@ -49,3 +49,15 @@ The sources are short attributed AI paraphrases, with access date and content ha
 Changed: corpus, app instructions, source metadata, and examples now address course questions. AI performed the implementation and technical checks. Learner browser observation and interpretation remain pending. Next: learner tries a real course question, checks the citation, and reports what is useful or unclear.
 
 AI checks on November 29 passed all five boundary tests. Three public questions returned supported IT 114 prerequisite and IT 120 topic answers and declined to invent IT 202 seat availability. The public test client initially received a Cloudflare 403 with its default identity; the retry used IS373-Studio/1.0. The catalog is a dated source snapshot.
+
+## Review 3 — checked release
+
+[Hosted planner](https://rag.bombayv.com/) · [Actual release checks](review-3-checks.json) · [Version and setup](review-3-setup.md).
+
+AI restarted the hosted app and Qdrant. The same import signature and collection survived, with 12 points before and after. Repeat terminal import returned unchanged with 12 chunks. Public import, collections, and data paths returned 404; Qdrant had no published port. These establish the observed boundary, with SSH required for operator import.
+
+Public questions exercised IT 202 prerequisites and a question about personal registration and seats. The latter declined to invent an answer. The first retrieved the correct passage but displayed alternatives ambiguously; AI strengthened the instruction to write OR between prerequisite alternatives and retested. Source summaries are dated paraphrases of four catalog descriptions. Citations link to the original catalog, whose course headings support the summaries.
+
+Laptop checks cover Python compilation, unique source IDs, and manifest hashes. CI covers boundary tests and an image build. Hosted traces demonstrate real retrieval/generation and persistence. See evidence for versioned CI results and the corrected answer.
+
+AI performed these operations and drafted this record. The learner previously reported testing the course planner successfully at Review 2. A new learner release interpretation remains pending. Next: inspect an answer and its citation and report whether its limitation is clear.
