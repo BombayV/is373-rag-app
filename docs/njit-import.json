@@ -1,0 +1,29 @@
+{
+  "source_count": 4,
+  "chunk_count": 12,
+  "embedding_model": "jina-embeddings-v5-text-nano",
+  "dimensions": 768,
+  "collection": "njit_it_jina5nano_768_v1_e4d3e9600e81",
+  "signature": "bb98a799b679962d95da6705088d685f74a012ff53425a70068d7818ef05f38d",
+  "synthetic": false,
+  "imported_at": "2026-11-30T03:51:30Z",
+  "sample": {
+    "payload": {
+      "chunk_id": "IT101-C01",
+      "source_id": "IT101",
+      "section": "IT 101 \u2014 Introduction to Information Technology",
+      "text": "# IT 101 \u2014 Introduction to Information Technology",
+      "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+      "version": "2026-2027-accessed-2026-11-29",
+      "synthetic": false,
+      "accessed": "2026-11-29",
+      "model": "jina-embeddings-v5-text-nano"
+    },
+    "first_four_dimensions": [
+      -0.06824720485710331,
+      -0.014869118879509535,
+      0.05673562572458005,
+      0.020145258481916097
+    ]
+  }
+}
