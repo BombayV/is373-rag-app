@@ -37,3 +37,15 @@ Proposed FastAPI app and private persistent Qdrant store behind existing hosting
 - Changed: deployed the [hosted guide](https://rag.bombayv.com/) on the existing proxy. The app indexes [five fictional lab documents](../corpus/manifest.json) in private Qdrant, retrieves passages with Jina embeddings, and uses Groq to generate answers with source references.
 - Checked: [real import and vector sample](hosted-import.json), [five public HTTPS question traces and answer review](hosted-evaluation.json), [keyword baseline](keyword-baseline.json), and [boundary tests and image-build CI](https://github.com/BombayV/is373-rag-app/actions/runs/42522309984). All five questions returned the expected source IDs in the top five, including the refusal on retry. The small corpus does not establish vector superiority. The public import endpoint returned 404 on retry; the existing proxy route files retained their checksums.
 - Next: for Release, verify recovery after a scoped restart, repeat the checks, and expand the evaluation with harder paraphrases and questions that lack evidence. [Draft PR](https://github.com/BombayV/is373-rag-app/pull/1).
+
+## Review 2 — NJIT course planner
+
+On November 29, the learner selected NJIT course planning to replace the fictional lab topic. AI chose a bounded first release covering IT 101, IT 114, IT 120, and IT 202. Earlier research and lab checks above describe the previous version.
+
+[Hosted planner](https://rag.bombayv.com/) · [Catalog source](https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/) · [Import manifest](../corpus/manifest.json) · [Stored chunk and import](njit-import.json) · [Current checks](njit-planner-checks.json).
+
+The sources are short attributed AI paraphrases, with access date and content hashes. Real Jina embeddings store the summaries in a separate Qdrant collection; Groq generates answers from retrieved passages and returns citations. Model, database, and provider choices carry forward from the working app. The system does not have transcripts, live sections, seats, or personal degree audit data. A catalog prerequisite is distinct from a registration eligibility decision.
+
+Changed: corpus, app instructions, source metadata, and examples now address course questions. AI performed the implementation and technical checks. Learner browser observation and interpretation remain pending. Next: learner tries a real course question, checks the citation, and reports what is useful or unclear.
+
+AI checks on November 29 passed all five boundary tests. Three public questions returned supported IT 114 prerequisite and IT 120 topic answers and declined to invent IT 202 seat availability. The public test client initially received a Cloudflare 403 with its default identity; the retry used IS373-Studio/1.0. The catalog is a dated source snapshot.
