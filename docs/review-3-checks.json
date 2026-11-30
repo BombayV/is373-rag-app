@@ -193,10 +193,10 @@
     "Four source IDs unique"
   ],
   "ci": {
-    "version": "ff33f3c5462a90fa7ad66cec4f0842b6291a708d",
+    "version": "1b4bef2be1aebc254e2821895f19ce32cc12599d",
     "result": "success",
-    "url": "https://github.com/BombayV/is373-rag-app/actions/runs/46349751628",
-    "scope": "boundary unit tests and container image build; predates prerequisite wording fix"
+    "url": "https://github.com/BombayV/is373-rag-app/actions/runs/46350970095",
+    "scope": "boundary unit tests and container image build, including prerequisite wording fix"
   },
   "prerequisite_retest": {
     "result": {

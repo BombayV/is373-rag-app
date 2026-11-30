@@ -61,3 +61,5 @@ Public questions exercised IT 202 prerequisites and a question about personal re
 Laptop checks cover Python compilation, unique source IDs, and manifest hashes. CI covers boundary tests and an image build. Hosted traces demonstrate real retrieval/generation and persistence. See evidence for versioned CI results and the corrected answer.
 
 AI performed these operations and drafted this record. The learner previously reported testing the course planner successfully at Review 2. A new learner release interpretation remains pending. Next: inspect an answer and its citation and report whether its limitation is clear.
+
+[CI for release code 1b4bef2](https://github.com/BombayV/is373-rag-app/actions/runs/46350970095) passed boundary tests and image build. The hosted prerequisite retest expresses the options in one sentence joined by “or.”
