@@ -1,0 +1,660 @@
+*{
+  box-sizing:border-box}
+  html{
+    scroll-behavior:smooth;
+    scroll-padding-top:24px}
+    body{
+      margin:0;
+      background:#0d1418;
+      color:#e9f0eb;
+      font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      background-image:radial-gradient(ellipse at 82% 10%,#1d39333d,transparent 50%),radial-gradient(#9bbdab0c .7px,transparent .8px);
+      background-size:100% 1100px,6px 6px}
+      a{
+        color:inherit;
+        text-underline-offset:5px}
+        button,textarea{
+          font:inherit}
+          button{
+            cursor:pointer}
+            a:focus-visible,button:focus-visible,textarea:focus-visible,summary:focus-visible{
+              outline:3px solid #abdfbe;
+              outline-offset:5px}
+              .skip{
+                position:absolute;
+                left:16px;
+                top:-80px;
+                background:#b9e6cb;
+                color:#142b20;
+                padding:12px;
+                z-index:20}
+                .skip:focus{
+                  top:12px}
+                  .site-header,main,footer{
+                    max-width:1240px;
+                    margin:auto}
+                    .site-header{
+                      display:flex;
+                      justify-content:space-between;
+                      align-items:center;
+                      padding:30px 36px;
+                      border-bottom:1px solid #a4c4b51f;
+                      gap:30px}
+                      .brand{
+                        display:flex;
+                        align-items:center;
+                        gap:12px;
+                        text-decoration:none;
+                        white-space:nowrap;
+                        font-size:15px}
+                        .brand strong{
+                          font-weight:500;
+                          color:#a7bdb2;
+                          margin-left:5px}
+                          .brand-mark{
+                            display:grid;
+                            grid-template-columns:9px 9px;
+                            gap:3px;
+                            padding:10px;
+                            border:1px solid #56836f66;
+                            border-radius:10px;
+                            background:#1b3027}
+                            .brand-mark i{
+                              width:9px;
+                              height:9px;
+                              background:#a6d9ba;
+                              border-radius:2px}
+                              .brand-mark i:last-child{
+                                background:#568b70}
+                                nav{
+                                  display:flex;
+                                  gap:26px;
+                                  font-size:14px}
+                                  nav a{
+                                    text-decoration:none;
+                                    color:#becbc3}
+                                    nav a:hover{
+                                      color:#b9e6cb}
+                                      main{
+                                        padding:0 36px}
+                                        .hero{
+                                          display:grid;
+                                          grid-template-columns:1.2fr 1fr;
+                                          gap:65px;
+                                          align-items:center;
+                                          padding:75px 0 65px}
+                                          .eyebrow{
+                                            font-size:12px;
+                                            letter-spacing:.14em;
+                                            font-weight:650;
+                                            color:#9cc5af;
+                                            margin:0 0 18px}
+                                            h1{
+                                              font:500 clamp(38px,4.2vw,58px)/1.13 Georgia,serif;
+                                              letter-spacing:-.035em;
+                                              margin:0 0 25px}
+                                              h1 span{
+                                                color:#a3d5b6}
+                                                .intro{
+                                                  max-width:520px;
+                                                  font-size:18px;
+                                                  color:#b6c6bd;
+                                                  line-height:1.7}
+                                                  .primary-link{
+                                                    display:inline-block;
+                                                    padding:12px 19px;
+                                                    margin-top:12px;
+                                                    border-radius:8px;
+                                                    background:#b3dfc3;
+                                                    color:#162a20;
+                                                    font-size:14px;
+                                                    font-weight:650;
+                                                    text-decoration:none}
+                                                    .scope{
+                                                      font-size:12px;
+                                                      color:#91a89a;
+                                                      margin:18px 0 0}
+                                                      .answer-map{
+                                                        position:relative;
+                                                        isolation:isolate;
+                                                        margin:0;
+                                                        min-height:380px;
+                                                        border:1px solid #5e90704d;
+                                                        border-radius:18px;
+                                                        padding:25px 28px 20px;
+                                                        background:linear-gradient(140deg,#1b2e26cc,#111d1dcc);
+                                                        box-shadow:0 20px 70px #0003;
+                                                        overflow:hidden}
+                                                        .map-grid{
+                                                          position:absolute;
+                                                          inset:0;
+                                                          z-index:-1;
+                                                          background-image:linear-gradient(#83ad9210 1px,transparent 1px),linear-gradient(90deg,#83ad9210 1px,transparent 1px);
+                                                          background-size:24px 24px;
+                                                          mask-image:linear-gradient(#000,transparent)}
+                                                          .map-label{
+                                                            font-size:10px;
+                                                            letter-spacing:.14em;
+                                                            color:#9bbba8;
+                                                            margin-bottom:24px}
+                                                            .map-source{
+                                                              display:flex;
+                                                              align-items:center;
+                                                              gap:14px}
+                                                              .map-source div,.map-output div{
+                                                                display:flex;
+                                                                flex-direction:column}
+                                                                .map-source small{
+                                                                  font-size:10px;
+                                                                  letter-spacing:.1em;
+                                                                  color:#9db2a5}
+                                                                  .map-source strong{
+                                                                    font-size:16px;
+                                                                    font-weight:550}
+                                                                    .map-source div>span,.map-output div>span{
+                                                                      font-size:12px;
+                                                                      color:#a1b6a9}
+                                                                      .document-icon{
+                                                                        display:block;
+                                                                        width:30px;
+                                                                        height:38px;
+                                                                        border:1px solid #7cab8c;
+                                                                        border-radius:4px;
+                                                                        background:repeating-linear-gradient(transparent 0 7px,#7cab8c44 7px 8px,transparent 8px 9px);
+                                                                        background-origin:content-box;
+                                                                        padding:7px}
+                                                                        .map-connector{
+                                                                          display:flex;
+                                                                          flex-direction:column;
+                                                                          gap:5px;
+                                                                          margin:12px 0 12px 15px}
+                                                                          .map-connector span{
+                                                                            width:2px;
+                                                                            height:3px;
+                                                                            background:#87b69a}
+                                                                            .map-passage{
+                                                                              margin-left:44px;
+                                                                              padding:16px 18px;
+                                                                              background:#213a2d;
+                                                                              border:1px solid #608a6c;
+                                                                              border-radius:9px;
+                                                                              transform:rotate(-2deg);
+                                                                              box-shadow:0 10px 20px #0003}
+                                                                              .passage-top{
+                                                                                display:flex;
+                                                                                justify-content:space-between;
+                                                                                align-items:center;
+                                                                                gap:8px}
+                                                                                .passage-top span,.chunk{
+                                                                                  font:11px/1.4 ui-monospace,monospace;
+                                                                                  color:#c4e3cd}
+                                                                                  .passage-top small{
+                                                                                    font-size:9px;
+                                                                                    letter-spacing:.08em;
+                                                                                    color:#acc8b5}
+                                                                                    .map-passage>strong{
+                                                                                      display:block;
+                                                                                      margin:8px 0;
+                                                                                      font-size:16px;
+                                                                                      font-weight:550}
+                                                                                      .text-lines{
+                                                                                        display:grid;
+                                                                                        gap:5px;
+                                                                                        margin-bottom:9px}
+                                                                                        .text-lines i{
+                                                                                          display:block;
+                                                                                          height:3px;
+                                                                                          background:#89ae9266;
+                                                                                          border-radius:3px}
+                                                                                          .text-lines i:nth-child(2){
+                                                                                            width:87%}
+                                                                                            .text-lines i:last-child{
+                                                                                              width:64%}
+                                                                                              .map-output{
+                                                                                                display:flex;
+                                                                                                gap:12px;
+                                                                                                align-items:center;
+                                                                                                margin:23px 0 0 44px}
+                                                                                                .check-icon{
+                                                                                                  background:#badfc5;
+                                                                                                  color:#254a31;
+                                                                                                  border-radius:50%;
+                                                                                                  width:25px;
+                                                                                                  height:25px;
+                                                                                                  display:grid;
+                                                                                                  place-items:center}
+                                                                                                  .map-output strong{
+                                                                                                    font-size:13px;
+                                                                                                    font-weight:600}
+                                                                                                    .answer-map figcaption{
+                                                                                                      font-size:11px;
+                                                                                                      color:#9cb1a3;
+                                                                                                      margin-top:22px}
+                                                                                                      .workspace{
+                                                                                                        display:grid;
+                                                                                                        grid-template-columns:290px minmax(0,1fr);
+                                                                                                        border:1px solid #68887555;
+                                                                                                        border-radius:18px;
+                                                                                                        overflow:hidden;
+                                                                                                        background:#111d1c;
+                                                                                                        box-shadow:0 20px 60px #0002}
+                                                                                                        .course-panel{
+                                                                                                          padding:28px 22px;
+                                                                                                          background:linear-gradient(180deg,#172620,#14211e);
+                                                                                                          border-right:1px solid #68887544}
+                                                                                                          .panel-heading h2{
+                                                                                                            font-size:23px;
+                                                                                                            line-height:1.3;
+                                                                                                            font-weight:550;
+                                                                                                            letter-spacing:-.025em;
+                                                                                                            margin:0 0 8px}
+                                                                                                            .panel-heading .eyebrow{
+                                                                                                              font-size:10px;
+                                                                                                              margin-bottom:12px}
+                                                                                                              .panel-heading p:not(.eyebrow){
+                                                                                                                font-size:13px;
+                                                                                                                color:#aabfb1;
+                                                                                                                margin-top:7px}
+                                                                                                                .course-list{
+                                                                                                                  display:grid;
+                                                                                                                  gap:10px;
+                                                                                                                  margin:24px 0}
+                                                                                                                  .course-card{
+                                                                                                                    text-align:left;
+                                                                                                                    display:flex;
+                                                                                                                    flex-direction:column;
+                                                                                                                    padding:15px;
+                                                                                                                    border:1px solid #6a907044;
+                                                                                                                    border-radius:9px;
+                                                                                                                    background:#a5d2b405;
+                                                                                                                    color:#e2eee5;
+                                                                                                                    width:100%;
+                                                                                                                    transition:background .15s,border-color .15s}
+                                                                                                                    .course-card:hover,.course-card.is-selected{
+                                                                                                                      background:#8bc8a018;
+                                                                                                                      border-color:#95cba5}
+                                                                                                                      .course-code{
+                                                                                                                        display:flex;
+                                                                                                                        justify-content:space-between;
+                                                                                                                        align-items:center;
+                                                                                                                        width:100%;
+                                                                                                                        font:12px/1.5 ui-monospace,monospace;
+                                                                                                                        color:#aed8bc}
+                                                                                                                        .course-code span{
+                                                                                                                          font:10px/1.5 system-ui,sans-serif;
+                                                                                                                          color:#9eb6a5}
+                                                                                                                          .course-card strong{
+                                                                                                                            font-size:14px;
+                                                                                                                            font-weight:600;
+                                                                                                                            margin:8px 0 3px}
+                                                                                                                            .course-card>span:last-child{
+                                                                                                                              font-size:12px;
+                                                                                                                              color:#a4b9ab}
+                                                                                                                              .catalog-link{
+                                                                                                                                font-size:12px;
+                                                                                                                                color:#b3cbbb}
+                                                                                                                                .question-panel{
+                                                                                                                                  padding:32px}
+                                                                                                                                  .question-panel .panel-heading{
+                                                                                                                                    margin-bottom:25px}
+                                                                                                                                    label{
+                                                                                                                                      display:block;
+                                                                                                                                      font-size:13px;
+                                                                                                                                      font-weight:550;
+                                                                                                                                      margin-bottom:10px;
+                                                                                                                                      color:#c4d4ca}
+                                                                                                                                      textarea{
+                                                                                                                                        display:block;
+                                                                                                                                        resize:vertical;
+                                                                                                                                        width:100%;
+                                                                                                                                        min-height:120px;
+                                                                                                                                        max-height:360px;
+                                                                                                                                        border:1px solid #68887588;
+                                                                                                                                        border-radius:10px;
+                                                                                                                                        background:#0d1816;
+                                                                                                                                        color:#edf6ef;
+                                                                                                                                        padding:17px;
+                                                                                                                                        font-size:16px;
+                                                                                                                                        line-height:1.6}
+                                                                                                                                        textarea::placeholder{
+                                                                                                                                          color:#829e8d}
+                                                                                                                                          .form-bottom{
+                                                                                                                                            display:flex;
+                                                                                                                                            justify-content:space-between;
+                                                                                                                                            align-items:center;
+                                                                                                                                            gap:20px;
+                                                                                                                                            margin:14px 0}
+                                                                                                                                            .form-bottom p{
+                                                                                                                                              font-size:11px;
+                                                                                                                                              color:#9bb3a4;
+                                                                                                                                              max-width:225px;
+                                                                                                                                              margin:0}
+                                                                                                                                              .submit-button{
+                                                                                                                                                display:flex;
+                                                                                                                                                align-items:center;
+                                                                                                                                                justify-content:center;
+                                                                                                                                                gap:22px;
+                                                                                                                                                white-space:nowrap;
+                                                                                                                                                padding:12px 17px;
+                                                                                                                                                background:#b5e0c4;
+                                                                                                                                                color:#172c20;
+                                                                                                                                                border:0;
+                                                                                                                                                border-radius:8px;
+                                                                                                                                                font-size:14px;
+                                                                                                                                                font-weight:650;
+                                                                                                                                                min-width:165px}
+                                                                                                                                                .submit-button:hover{
+                                                                                                                                                  background:#d0eed9}
+                                                                                                                                                  .submit-button:disabled{
+                                                                                                                                                    opacity:.65;
+                                                                                                                                                    cursor:wait}
+                                                                                                                                                    .button-arrow{
+                                                                                                                                                      font-size:18px}
+                                                                                                                                                      .examples{
+                                                                                                                                                        display:flex;
+                                                                                                                                                        gap:8px;
+                                                                                                                                                        flex-wrap:wrap;
+                                                                                                                                                        border-bottom:1px solid #68887544;
+                                                                                                                                                        padding:9px 0 27px}
+                                                                                                                                                        .examples button{
+                                                                                                                                                          border:1px solid #68887555;
+                                                                                                                                                          border-radius:20px;
+                                                                                                                                                          padding:7px 10px;
+                                                                                                                                                          background:transparent;
+                                                                                                                                                          color:#afc7b8;
+                                                                                                                                                          font-size:13px}
+                                                                                                                                                          .examples button:hover{
+                                                                                                                                                            border-color:#a3cfb1;
+                                                                                                                                                            color:#e8f2eb}
+                                                                                                                                                            #response{
+                                                                                                                                                              padding-top:24px;
+                                                                                                                                                              min-height:220px}
+                                                                                                                                                              .response-heading,.sources-heading{
+                                                                                                                                                                display:flex;
+                                                                                                                                                                justify-content:space-between;
+                                                                                                                                                                align-items:center;
+                                                                                                                                                                gap:10px}
+                                                                                                                                                                .response-heading h3,.sources-heading h3{
+                                                                                                                                                                  font-size:14px;
+                                                                                                                                                                  font-weight:600;
+                                                                                                                                                                  margin:0}
+                                                                                                                                                                  #response-state{
+                                                                                                                                                                    font-size:9px;
+                                                                                                                                                                    letter-spacing:.1em;
+                                                                                                                                                                    color:#88a995}
+                                                                                                                                                                    #status{
+                                                                                                                                                                      font-size:12px;
+                                                                                                                                                                      color:#9db5a6;
+                                                                                                                                                                      margin:10px 0}
+                                                                                                                                                                      #empty-state{
+                                                                                                                                                                        text-align:center;
+                                                                                                                                                                        padding:18px 5px 28px}
+                                                                                                                                                                        #empty-state p{
+                                                                                                                                                                          font-size:14px;
+                                                                                                                                                                          color:#c6d9cb;
+                                                                                                                                                                          margin:10px 0 4px}
+                                                                                                                                                                          #empty-state>span{
+                                                                                                                                                                            font-size:12px;
+                                                                                                                                                                            color:#8fa999}
+                                                                                                                                                                            .empty-graphic{
+                                                                                                                                                                              width:65px;
+                                                                                                                                                                              height:60px;
+                                                                                                                                                                              position:relative;
+                                                                                                                                                                              margin:auto}
+                                                                                                                                                                              .empty-graphic>span:not(.empty-check){
+                                                                                                                                                                                position:absolute;
+                                                                                                                                                                                width:38px;
+                                                                                                                                                                                height:45px;
+                                                                                                                                                                                border:1px solid #769d8188;
+                                                                                                                                                                                border-radius:5px;
+                                                                                                                                                                                background:#16271e;
+                                                                                                                                                                                left:7px;
+                                                                                                                                                                                top:2px;
+                                                                                                                                                                                transform:rotate(-13deg)}
+                                                                                                                                                                                .empty-graphic>span:nth-child(2){
+                                                                                                                                                                                  transform:rotate(8deg);
+                                                                                                                                                                                  left:21px;
+                                                                                                                                                                                  top:7px;
+                                                                                                                                                                                  background:repeating-linear-gradient(#1c3025 0 9px,#48685155 9px 10px);
+                                                                                                                                                                                  border-color:#7d9d85}
+                                                                                                                                                                                  .empty-check{
+                                                                                                                                                                                    position:absolute;
+                                                                                                                                                                                    right:-3px;
+                                                                                                                                                                                    bottom:0;
+                                                                                                                                                                                    background:#a9d3b5;
+                                                                                                                                                                                    border:4px solid #111d1c;
+                                                                                                                                                                                    border-radius:50%;
+                                                                                                                                                                                    width:28px;
+                                                                                                                                                                                    height:28px;
+                                                                                                                                                                                    color:#193821;
+                                                                                                                                                                                    font-size:13px;
+                                                                                                                                                                                    display:grid;
+                                                                                                                                                                                    place-items:center}
+                                                                                                                                                                                    #answer{
+                                                                                                                                                                                      white-space:pre-wrap;
+                                                                                                                                                                                      font-size:16px;
+                                                                                                                                                                                      line-height:1.8;
+                                                                                                                                                                                      padding:20px 0;
+                                                                                                                                                                                      color:#e5f2e9}
+                                                                                                                                                                                      .sources-heading{
+                                                                                                                                                                                        border-top:1px solid #68887555;
+                                                                                                                                                                                        padding-top:24px}
+                                                                                                                                                                                        #source-count{
+                                                                                                                                                                                          font-size:11px;
+                                                                                                                                                                                          color:#9fbdab}
+                                                                                                                                                                                          .source-help{
+                                                                                                                                                                                            font-size:12px;
+                                                                                                                                                                                            color:#a7bdaf}
+                                                                                                                                                                                            .source{
+                                                                                                                                                                                              border:1px solid #68887544;
+                                                                                                                                                                                              border-radius:8px;
+                                                                                                                                                                                              margin-top:10px;
+                                                                                                                                                                                              overflow:hidden}
+                                                                                                                                                                                              .source summary{
+                                                                                                                                                                                                padding:13px 15px;
+                                                                                                                                                                                                font-size:13px;
+                                                                                                                                                                                                color:#c8dfcf;
+                                                                                                                                                                                                cursor:pointer}
+                                                                                                                                                                                                .source summary::marker{
+                                                                                                                                                                                                  color:#95bd9f}
+                                                                                                                                                                                                  .source-body{
+                                                                                                                                                                                                    padding:0 15px 15px}
+                                                                                                                                                                                                    .source p{
+                                                                                                                                                                                                      font-size:13px;
+                                                                                                                                                                                                      white-space:pre-wrap;
+                                                                                                                                                                                                      margin-top:0;
+                                                                                                                                                                                                      color:#b7ccbf}
+                                                                                                                                                                                                      .source a{
+                                                                                                                                                                                                        font-size:14px;
+                                                                                                                                                                                                        color:#b6e0c2}
+                                                                                                                                                                                                        .source-meta{
+                                                                                                                                                                                                          display:block;
+                                                                                                                                                                                                          font-size:11px;
+                                                                                                                                                                                                          color:#91ae9b;
+                                                                                                                                                                                                          margin:10px 0}
+                                                                                                                                                                                                          #response.is-loading #response-state::after{
+                                                                                                                                                                                                            content:' …';
+                                                                                                                                                                                                            display:inline-block;
+                                                                                                                                                                                                            animation:breathe 1s infinite}
+                                                                                                                                                                                                            #response.is-error #status{
+                                                                                                                                                                                                              color:#f2b8a8}
+                                                                                                                                                                                                              .boundaries{
+                                                                                                                                                                                                                display:grid;
+                                                                                                                                                                                                                grid-template-columns:1fr 1fr;
+                                                                                                                                                                                                                gap:70px;
+                                                                                                                                                                                                                margin:40px 0 65px;
+                                                                                                                                                                                                                padding:26px 0;
+                                                                                                                                                                                                                border-top:1px solid #68887533}
+                                                                                                                                                                                                                .boundaries h2{
+                                                                                                                                                                                                                  font-size:15px;
+                                                                                                                                                                                                                  font-weight:550;
+                                                                                                                                                                                                                  margin:0 0 10px}
+                                                                                                                                                                                                                  .boundaries p{
+                                                                                                                                                                                                                    font-size:12px;
+                                                                                                                                                                                                                    color:#9fb5a7}
+                                                                                                                                                                                                                    .boundaries summary{
+                                                                                                                                                                                                                      font-size:13px;
+                                                                                                                                                                                                                      color:#b6cbbd;
+                                                                                                                                                                                                                      cursor:pointer}
+                                                                                                                                                                                                                      footer{
+                                                                                                                                                                                                                        padding:23px 36px 30px;
+                                                                                                                                                                                                                        border-top:1px solid #68887533;
+                                                                                                                                                                                                                        display:flex;
+                                                                                                                                                                                                                        justify-content:space-between;
+                                                                                                                                                                                                                        gap:20px;
+                                                                                                                                                                                                                        font-size:11px;
+                                                                                                                                                                                                                        color:#93ac9b}
+                                                                                                                                                                                                                        footer div{
+                                                                                                                                                                                                                          display:flex;
+                                                                                                                                                                                                                          gap:20px}
+                                                                                                                                                                                                                          @keyframes breathe{
+                                                                                                                                                                                                                            50%{
+                                                                                                                                                                                                                              opacity:.3}
+                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                            [hidden]{
+                                                                                                                                                                                                                              display:none!important}
+                                                                                                                                                                                                                              @media(max-width:1000px){
+                                                                                                                                                                                                                                .hero{
+                                                                                                                                                                                                                                  gap:30px}
+                                                                                                                                                                                                                                  .workspace{
+                                                                                                                                                                                                                                    grid-template-columns:250px minmax(0,1fr)}
+                                                                                                                                                                                                                                    .question-panel{
+                                                                                                                                                                                                                                      padding:25px}
+                                                                                                                                                                                                                                      .site-header,main,footer{
+                                                                                                                                                                                                                                        padding-left:25px;
+                                                                                                                                                                                                                                        padding-right:25px}
+                                                                                                                                                                                                                                        .form-bottom{
+                                                                                                                                                                                                                                          align-items:flex-start;
+                                                                                                                                                                                                                                          flex-direction:column}
+                                                                                                                                                                                                                                          .submit-button{
+                                                                                                                                                                                                                                            width:100%}
+                                                                                                                                                                                                                                          }
+                                                                                                                                                                                                                                          @media(max-width:750px){
+                                                                                                                                                                                                                                            .hero{
+                                                                                                                                                                                                                                              grid-template-columns:1fr;
+                                                                                                                                                                                                                                              padding-top:45px;
+                                                                                                                                                                                                                                              gap:35px}
+                                                                                                                                                                                                                                              .hero-copy{
+                                                                                                                                                                                                                                                max-width:600px}
+                                                                                                                                                                                                                                                h1{
+                                                                                                                                                                                                                                                  font-size:46px}
+                                                                                                                                                                                                                                                  .answer-map{
+                                                                                                                                                                                                                                                    max-width:480px;
+                                                                                                                                                                                                                                                    width:100%;
+                                                                                                                                                                                                                                                    justify-self:center}
+                                                                                                                                                                                                                                                    .workspace{
+                                                                                                                                                                                                                                                      grid-template-columns:1fr}
+                                                                                                                                                                                                                                                      .course-panel{
+                                                                                                                                                                                                                                                        border-right:0;
+                                                                                                                                                                                                                                                        border-bottom:1px solid #68887544;
+                                                                                                                                                                                                                                                        padding:22px}
+                                                                                                                                                                                                                                                        .course-list{
+                                                                                                                                                                                                                                                          grid-template-columns:1fr 1fr;
+                                                                                                                                                                                                                                                          margin:20px 0}
+                                                                                                                                                                                                                                                          .course-card{
+                                                                                                                                                                                                                                                            padding:12px}
+                                                                                                                                                                                                                                                            .boundaries{
+                                                                                                                                                                                                                                                              gap:25px;
+                                                                                                                                                                                                                                                              grid-template-columns:1fr}
+                                                                                                                                                                                                                                                              .site-header{
+                                                                                                                                                                                                                                                                padding-top:20px;
+                                                                                                                                                                                                                                                                padding-bottom:20px;
+                                                                                                                                                                                                                                                                gap:15px;
+                                                                                                                                                                                                                                                                flex-wrap:wrap}
+                                                                                                                                                                                                                                                                nav{
+                                                                                                                                                                                                                                                                  gap:20px;
+                                                                                                                                                                                                                                                                  font-size:12px}
+                                                                                                                                                                                                                                                                  .brand{
+                                                                                                                                                                                                                                                                    font-size:14px}
+                                                                                                                                                                                                                                                                    .form-bottom{
+                                                                                                                                                                                                                                                                      flex-direction:row;
+                                                                                                                                                                                                                                                                      align-items:center}
+                                                                                                                                                                                                                                                                      .submit-button{
+                                                                                                                                                                                                                                                                        width:auto}
+                                                                                                                                                                                                                                                                        .form-bottom p{
+                                                                                                                                                                                                                                                                          max-width:180px}
+                                                                                                                                                                                                                                                                          footer{
+                                                                                                                                                                                                                                                                            flex-direction:column}
+                                                                                                                                                                                                                                                                          }
+                                                                                                                                                                                                                                                                          @media(max-width:420px){
+                                                                                                                                                                                                                                                                            main,.site-header,footer{
+                                                                                                                                                                                                                                                                              padding-left:18px;
+                                                                                                                                                                                                                                                                              padding-right:18px}
+                                                                                                                                                                                                                                                                              h1{
+                                                                                                                                                                                                                                                                                font-size:38px}
+                                                                                                                                                                                                                                                                                .intro{
+                                                                                                                                                                                                                                                                                  font-size:16px}
+                                                                                                                                                                                                                                                                                  .hero{
+                                                                                                                                                                                                                                                                                    padding-bottom:40px}
+                                                                                                                                                                                                                                                                                    .answer-map{
+                                                                                                                                                                                                                                                                                      padding:22px 20px}
+                                                                                                                                                                                                                                                                                      .map-passage{
+                                                                                                                                                                                                                                                                                        margin-left:25px}
+                                                                                                                                                                                                                                                                                        .map-output{
+                                                                                                                                                                                                                                                                                          margin-left:25px}
+                                                                                                                                                                                                                                                                                          .question-panel{
+                                                                                                                                                                                                                                                                                            padding:22px 18px}
+                                                                                                                                                                                                                                                                                            .course-card strong{
+                                                                                                                                                                                                                                                                                              font-size:14px}
+                                                                                                                                                                                                                                                                                              .course-card>span:last-child{
+                                                                                                                                                                                                                                                                                                font-size:11px}
+                                                                                                                                                                                                                                                                                                .form-bottom{
+                                                                                                                                                                                                                                                                                                  flex-direction:column;
+                                                                                                                                                                                                                                                                                                  align-items:stretch}
+                                                                                                                                                                                                                                                                                                  .form-bottom p{
+                                                                                                                                                                                                                                                                                                    max-width:100%}
+                                                                                                                                                                                                                                                                                                    .response-heading{
+                                                                                                                                                                                                                                                                                                      align-items:flex-start;
+                                                                                                                                                                                                                                                                                                      flex-direction:column}
+                                                                                                                                                                                                                                                                                                      .brand strong{
+                                                                                                                                                                                                                                                                                                        margin-left:2px}
+                                                                                                                                                                                                                                                                                                      }
+                                                                                                                                                                                                                                                                                                      @media(prefers-reduced-motion:reduce){
+                                                                                                                                                                                                                                                                                                        html{
+                                                                                                                                                                                                                                                                                                          scroll-behavior:auto}
+                                                                                                                                                                                                                                                                                                          *{
+                                                                                                                                                                                                                                                                                                            animation:none!important;
+                                                                                                                                                                                                                                                                                                            transition:none!important}
+                                                                                                                                                                                                                                                                                                          }
+                                                                                                                                                                                                                                                                                                          #answered-question{
+                                                                                                                                                                                                                                                                                                            font-size:13px;
+                                                                                                                                                                                                                                                                                                            font-weight:600;
+                                                                                                                                                                                                                                                                                                            color:#bfd9c8;
+                                                                                                                                                                                                                                                                                                            margin:18px 0 0;
+                                                                                                                                                                                                                                                                                                            padding:12px 15px;
+                                                                                                                                                                                                                                                                                                            border-left:2px solid #83b595;
+                                                                                                                                                                                                                                                                                                            background:#84b6930a}
+.course-search-label {
+  margin-top: 20px;
+}
+#course-search {
+  width: 100%;
+  border: 1px solid #68887588;
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: #0d1816;
+  color: #edf6ef;
+  font: inherit;
+  font-size: 14px;
+}
+#course-search:focus-visible {
+  outline: 3px solid #abdfbe;
+  outline-offset: 4px;
+}
+#course-list-count, #no-courses {
+  font-size: 12px;
+  color: #aabfb1;
+}
+.course-list {
+  max-height: 620px;
+  overflow-y: auto;
+  padding: 6px;
+  margin-left: -6px;
+  margin-right: -6px;
+  scrollbar-color: #6e9b7f #14211e;
+}
+@media(max-width:750px) {
+  .course-list {
+    max-height: 360px;
+  }
+}

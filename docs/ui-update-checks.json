@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-12-08T04:17:58.301634+00:00",
+  "environment": "AI browser on hosted rag.bombayv.com",
+  "question": "What are the prerequisites for IT 202?",
+  "displayed_answer": "The prerequisites for IT 202 are: CS 100, CS 113, CS 115, or a high-level programming course approved by the department [IT202-C02].",
+  "retrieved_passages": 5,
+  "checks": [
+    "IT 202 course card filled the question",
+    "Submission showed disabled loading state and then enabled answer state",
+    "Correct source IT202-C02 was first and expanded",
+    "Enter expanded IT120-C02 source details",
+    "Official catalog link retained on the source card",
+    "Desktop viewport 1280 equals document scroll width 1280",
+    "Phone viewport 390 equals document scroll width 390",
+    "Phone course-card and passage screenshots inspected"
+  ],
+  "local": [
+    "JavaScript syntax check passed",
+    "HTML IDs unique and required controls present"
+  ],
+  "limits": [
+    "AI browser checks, not learner or classmate observations",
+    "Four dated catalog summaries; no live registration feed"
+  ]
+}

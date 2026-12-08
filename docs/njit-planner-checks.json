@@ -1,0 +1,222 @@
+{
+  "executed_at": "2026-11-30T03:51:59.559523+00:00",
+  "boundary_tests_passed": 5,
+  "queries": [
+    {
+      "question": "What are the prerequisites for IT 114?",
+      "result": {
+        "answer": "The prerequisites for IT\u202f114 are\u202fCS\u202f113 or\u202fCS\u202f115\u3010IT114-C02\u3011.",
+        "sources": [
+          {
+            "chunk_id": "IT114-C02",
+            "source_id": "IT114",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 114 is a 3-credit course. Prerequisite: CS 113 or CS 115. Covers data structures, sorting and searching, sockets and client/server programming, and recursion.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-11-29",
+            "synthetic": false,
+            "accessed": "2026-11-29",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.79084265
+          },
+          {
+            "chunk_id": "IT114-C01",
+            "source_id": "IT114",
+            "section": "IT 114 \u2014 Advanced Programming for Information Technology",
+            "text": "# IT 114 \u2014 Advanced Programming for Information Technology",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-11-29",
+            "synthetic": false,
+            "accessed": "2026-11-29",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.6812943
+          },
+          {
+            "chunk_id": "IT202-C02",
+            "source_id": "IT202",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 202 is a 3-credit course. Prerequisite: CS 100, CS 113, CS 115, or a high-level programming course approved by the department. Covers HTML, CSS, JavaScript, PHP, SQL, and web hosting.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-11-29",
+            "synthetic": false,
+            "accessed": "2026-11-29",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.6127348
+          },
+          {
+            "chunk_id": "IT101-C02",
+            "source_id": "IT101",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 101 is a 3-credit course. Introduces computing hardware, networking, operating systems, software development, SQL, and web concepts through lab work. No prerequisite is listed in this course description.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-11-29",
+            "synthetic": false,
+            "accessed": "2026-11-29",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.6083746
+          },
+          {
+            "chunk_id": "IT120-C02",
+            "source_id": "IT120",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 120 is a 3-credit course. Covers OSI, network hardware, protocols, wired and wireless networking, and TCP/IP. No prerequisite is listed in this course description.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-11-29",
+            "synthetic": false,
+            "accessed": "2026-11-29",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.5299612
+          }
+        ],
+        "context": "[IT114-C02] ## Catalog summary\nIT 114 is a 3-credit course. Prerequisite: CS 113 or CS 115. Covers data structures, sorting and searching, sockets and client/server programming, and recursion.\n\n[IT114-C01] # IT 114 \u2014 Advanced Programming for Information Technology\n\n[IT202-C02] ## Catalog summary\nIT 202 is a 3-credit course. Prerequisite: CS 100, CS 113, CS 115, or a high-level programming course approved by the department. Covers HTML, CSS, JavaScript, PHP, SQL, and web hosting.\n\n[IT101-C02] ## Catalog summary\nIT 101 is a 3-credit course. Introduces computing hardware, networking, operating systems, software development, SQL, and web concepts through lab work. No prerequisite is listed in this course description.\n\n[IT120-C02] ## Catalog summary\nIT 120 is a 3-credit course. Covers OSI, network hardware, protocols, wired and wireless networking, and TCP/IP. No prerequisite is listed in this course description.",
+        "embedding_model": "jina-embeddings-v5-text-nano",
+        "generation_model": "openai/gpt-oss-20b",
+        "synthetic": false
+      }
+    },
+    {
+      "question": "Which course covers networking and TCP/IP?",
+      "result": {
+        "answer": "The course that covers networking and TCP/IP is **IT\u202f120**\u3010IT120-C02\u3011.",
+        "sources": [
+          {
+            "chunk_id": "IT120-C02",
+            "source_id": "IT120",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 120 is a 3-credit course. Covers OSI, network hardware, protocols, wired and wireless networking, and TCP/IP. No prerequisite is listed in this course description.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-11-29",
+            "synthetic": false,
+            "accessed": "2026-11-29",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.701956
+          },
+          {
+            "chunk_id": "IT120-C01",
+            "source_id": "IT120",
+            "section": "IT 120 \u2014 Introduction to Network Technology",
+            "text": "# IT 120 \u2014 Introduction to Network Technology",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-11-29",
+            "synthetic": false,
+            "accessed": "2026-11-29",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.5955557
+          },
+          {
+            "chunk_id": "IT101-C02",
+            "source_id": "IT101",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 101 is a 3-credit course. Introduces computing hardware, networking, operating systems, software development, SQL, and web concepts through lab work. No prerequisite is listed in this course description.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-11-29",
+            "synthetic": false,
+            "accessed": "2026-11-29",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.54273784
+          },
+          {
+            "chunk_id": "IT114-C02",
+            "source_id": "IT114",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 114 is a 3-credit course. Prerequisite: CS 113 or CS 115. Covers data structures, sorting and searching, sockets and client/server programming, and recursion.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-11-29",
+            "synthetic": false,
+            "accessed": "2026-11-29",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.52510244
+          },
+          {
+            "chunk_id": "IT202-C02",
+            "source_id": "IT202",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 202 is a 3-credit course. Prerequisite: CS 100, CS 113, CS 115, or a high-level programming course approved by the department. Covers HTML, CSS, JavaScript, PHP, SQL, and web hosting.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-11-29",
+            "synthetic": false,
+            "accessed": "2026-11-29",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.5075477
+          }
+        ],
+        "context": "[IT120-C02] ## Catalog summary\nIT 120 is a 3-credit course. Covers OSI, network hardware, protocols, wired and wireless networking, and TCP/IP. No prerequisite is listed in this course description.\n\n[IT120-C01] # IT 120 \u2014 Introduction to Network Technology\n\n[IT101-C02] ## Catalog summary\nIT 101 is a 3-credit course. Introduces computing hardware, networking, operating systems, software development, SQL, and web concepts through lab work. No prerequisite is listed in this course description.\n\n[IT114-C02] ## Catalog summary\nIT 114 is a 3-credit course. Prerequisite: CS 113 or CS 115. Covers data structures, sorting and searching, sockets and client/server programming, and recursion.\n\n[IT202-C02] ## Catalog summary\nIT 202 is a 3-credit course. Prerequisite: CS 100, CS 113, CS 115, or a high-level programming course approved by the department. Covers HTML, CSS, JavaScript, PHP, SQL, and web hosting.",
+        "embedding_model": "jina-embeddings-v5-text-nano",
+        "generation_model": "openai/gpt-oss-20b",
+        "synthetic": false
+      }
+    },
+    {
+      "question": "What seats are available in IT 202 next semester?",
+      "result": {
+        "answer": "I\u2019m sorry, but the provided catalog excerpts do not contain information about seat availability for IT\u202f202 next semester.",
+        "sources": [
+          {
+            "chunk_id": "IT202-C02",
+            "source_id": "IT202",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 202 is a 3-credit course. Prerequisite: CS 100, CS 113, CS 115, or a high-level programming course approved by the department. Covers HTML, CSS, JavaScript, PHP, SQL, and web hosting.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-11-29",
+            "synthetic": false,
+            "accessed": "2026-11-29",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.56256914
+          },
+          {
+            "chunk_id": "IT120-C03",
+            "source_id": "IT120",
+            "section": "Source and currency",
+            "text": "## Source and currency\nAI-written paraphrase of the NJIT 2026\u20132027 undergraduate IT catalog, accessed November 29, 2026. Verify the linked catalog and consult an advisor about individual eligibility.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-11-29",
+            "synthetic": false,
+            "accessed": "2026-11-29",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.47401053
+          },
+          {
+            "chunk_id": "IT202-C03",
+            "source_id": "IT202",
+            "section": "Source and currency",
+            "text": "## Source and currency\nAI-written paraphrase of the NJIT 2026\u20132027 undergraduate IT catalog, accessed November 29, 2026. Verify the linked catalog and consult an advisor about individual eligibility.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-11-29",
+            "synthetic": false,
+            "accessed": "2026-11-29",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.47401053
+          },
+          {
+            "chunk_id": "IT101-C03",
+            "source_id": "IT101",
+            "section": "Source and currency",
+            "text": "## Source and currency\nAI-written paraphrase of the NJIT 2026\u20132027 undergraduate IT catalog, accessed November 29, 2026. Verify the linked catalog and consult an advisor about individual eligibility.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-11-29",
+            "synthetic": false,
+            "accessed": "2026-11-29",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.47401053
+          },
+          {
+            "chunk_id": "IT114-C03",
+            "source_id": "IT114",
+            "section": "Source and currency",
+            "text": "## Source and currency\nAI-written paraphrase of the NJIT 2026\u20132027 undergraduate IT catalog, accessed November 29, 2026. Verify the linked catalog and consult an advisor about individual eligibility.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-11-29",
+            "synthetic": false,
+            "accessed": "2026-11-29",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.47401053
+          }
+        ],
+        "context": "[IT202-C02] ## Catalog summary\nIT 202 is a 3-credit course. Prerequisite: CS 100, CS 113, CS 115, or a high-level programming course approved by the department. Covers HTML, CSS, JavaScript, PHP, SQL, and web hosting.\n\n[IT120-C03] ## Source and currency\nAI-written paraphrase of the NJIT 2026\u20132027 undergraduate IT catalog, accessed November 29, 2026. Verify the linked catalog and consult an advisor about individual eligibility.\n\n[IT202-C03] ## Source and currency\nAI-written paraphrase of the NJIT 2026\u20132027 undergraduate IT catalog, accessed November 29, 2026. Verify the linked catalog and consult an advisor about individual eligibility.\n\n[IT101-C03] ## Source and currency\nAI-written paraphrase of the NJIT 2026\u20132027 undergraduate IT catalog, accessed November 29, 2026. Verify the linked catalog and consult an advisor about individual eligibility.\n\n[IT114-C03] ## Source and currency\nAI-written paraphrase of the NJIT 2026\u20132027 undergraduate IT catalog, accessed November 29, 2026. Verify the linked catalog and consult an advisor about individual eligibility.",
+        "embedding_model": "jina-embeddings-v5-text-nano",
+        "generation_model": "openai/gpt-oss-20b",
+        "synthetic": false
+      }
+    }
+  ]
+}

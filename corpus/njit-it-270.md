@@ -1,0 +1,7 @@
+# IT 270 — 3D Modeling and Animation
+
+## Catalog summary
+IT 270 is a 3-credit course. Prerequisites: CS 100 or CS 101 or CS 103 or CS 104 or CS 106 or CS 113 or CS 115 or BNFO 135 or BME 210 or SDET 101. Topics: Creating, texturing, rigging, and animating 3D models.
+
+## Source and currency
+AI-written paraphrase of the NJIT 2026–2027 undergraduate IT catalog, accessed December 7, 2026. Verify the linked catalog and consult an advisor about individual eligibility.
