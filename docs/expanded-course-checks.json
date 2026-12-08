@@ -1,0 +1,462 @@
+{
+  "executed_at": "2026-12-08T04:23:44.644823+00:00",
+  "environment": "AI public HTTPS checks",
+  "queries": [
+    {
+      "question": "What are the prerequisites for IT 302?",
+      "expected_source": "IT302",
+      "http_status": 200,
+      "expected_source_retrieved": true,
+      "result": {
+        "answer": "The prerequisites for IT\u202f302 are **IT\u202f202 or IS\u202f218**\u3010IT302-C02\u3011.",
+        "sources": [
+          {
+            "chunk_id": "IT302-C02",
+            "source_id": "IT302",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 302 is a 3-credit course. Prerequisites: IT 202 or IS 218. Topics: Advanced web applications, frontend frameworks, cloud backends, and NoSQL data.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.7209642
+          },
+          {
+            "chunk_id": "IT342-C02",
+            "source_id": "IT342",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 342 is a 3-credit course. Prerequisites: IT 120. Topics: Cloud computing, storage, networking, IAM, billing, and security.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.6821467
+          },
+          {
+            "chunk_id": "IT201-C02",
+            "source_id": "IT201",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 201 is a 3-credit course. Prerequisites: CS 100 or CS 101 or CS 103 or CS 104 or CS 106 or CS 113 or CS 115 or BNFO 135 or BME 210 or SDET 101. Topics: Information presentation, interface usability, visual design, and multimedia.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.6427751
+          },
+          {
+            "chunk_id": "IT202-C02",
+            "source_id": "IT202",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 202 is a 3-credit course. Prerequisites: CS 100 OR CS 113 OR CS 115 OR a high-level programming course approved by the department. Topics: Web development using HTML, CSS, JavaScript, PHP, SQL, and hosting concepts.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.64155084
+          },
+          {
+            "chunk_id": "IT230-C02",
+            "source_id": "IT230",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 230 is a 3-credit course. Prerequisites: IT 120 or CS 356. Topics: Security threats, cryptography, incident recovery, and network protection.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.63720846
+          }
+        ],
+        "context": "[IT302-C02] ## Catalog summary\nIT 302 is a 3-credit course. Prerequisites: IT 202 or IS 218. Topics: Advanced web applications, frontend frameworks, cloud backends, and NoSQL data.\n\n[IT342-C02] ## Catalog summary\nIT 342 is a 3-credit course. Prerequisites: IT 120. Topics: Cloud computing, storage, networking, IAM, billing, and security.\n\n[IT201-C02] ## Catalog summary\nIT 201 is a 3-credit course. Prerequisites: CS 100 or CS 101 or CS 103 or CS 104 or CS 106 or CS 113 or CS 115 or BNFO 135 or BME 210 or SDET 101. Topics: Information presentation, interface usability, visual design, and multimedia.\n\n[IT202-C02] ## Catalog summary\nIT 202 is a 3-credit course. Prerequisites: CS 100 OR CS 113 OR CS 115 OR a high-level programming course approved by the department. Topics: Web development using HTML, CSS, JavaScript, PHP, SQL, and hosting concepts.\n\n[IT230-C02] ## Catalog summary\nIT 230 is a 3-credit course. Prerequisites: IT 120 or CS 356. Topics: Security threats, cryptography, incident recovery, and network protection.",
+        "embedding_model": "jina-embeddings-v5-text-nano",
+        "generation_model": "openai/gpt-oss-20b",
+        "synthetic": false
+      }
+    },
+    {
+      "question": "What does IT 342 cover and what prerequisite does it list?",
+      "expected_source": "IT342",
+      "http_status": 200,
+      "expected_source_retrieved": true,
+      "result": {
+        "answer": "IT\u202f342 covers cloud computing, storage, networking, IAM, billing, and security. Its prerequisite is IT\u202f120\u3010IT342-C02\u3011.",
+        "sources": [
+          {
+            "chunk_id": "IT342-C02",
+            "source_id": "IT342",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 342 is a 3-credit course. Prerequisites: IT 120. Topics: Cloud computing, storage, networking, IAM, billing, and security.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.78123844
+          },
+          {
+            "chunk_id": "IT340-C02",
+            "source_id": "IT340",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 340 is a 3-credit course. Prerequisites: IT 120 or CS 356. Topics: Linux administration, users, backups, services, filesystems, and networks.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.719293
+          },
+          {
+            "chunk_id": "IT302-C02",
+            "source_id": "IT302",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 302 is a 3-credit course. Prerequisites: IT 202 or IS 218. Topics: Advanced web applications, frontend frameworks, cloud backends, and NoSQL data.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.6765388
+          },
+          {
+            "chunk_id": "IT230-C02",
+            "source_id": "IT230",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 230 is a 3-credit course. Prerequisites: IT 120 or CS 356. Topics: Security threats, cryptography, incident recovery, and network protection.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.6492986
+          },
+          {
+            "chunk_id": "IT240-C02",
+            "source_id": "IT240",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 240 is a 3-credit course. Prerequisites: CS 113 or CS 115. Topics: Shell and Perl scripts for automating administration across operating systems.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.6315756
+          }
+        ],
+        "context": "[IT342-C02] ## Catalog summary\nIT 342 is a 3-credit course. Prerequisites: IT 120. Topics: Cloud computing, storage, networking, IAM, billing, and security.\n\n[IT340-C02] ## Catalog summary\nIT 340 is a 3-credit course. Prerequisites: IT 120 or CS 356. Topics: Linux administration, users, backups, services, filesystems, and networks.\n\n[IT302-C02] ## Catalog summary\nIT 302 is a 3-credit course. Prerequisites: IT 202 or IS 218. Topics: Advanced web applications, frontend frameworks, cloud backends, and NoSQL data.\n\n[IT230-C02] ## Catalog summary\nIT 230 is a 3-credit course. Prerequisites: IT 120 or CS 356. Topics: Security threats, cryptography, incident recovery, and network protection.\n\n[IT240-C02] ## Catalog summary\nIT 240 is a 3-credit course. Prerequisites: CS 113 or CS 115. Topics: Shell and Perl scripts for automating administration across operating systems.",
+        "embedding_model": "jina-embeddings-v5-text-nano",
+        "generation_model": "openai/gpt-oss-20b",
+        "synthetic": false
+      }
+    },
+    {
+      "question": "Explain the prerequisite groups for IT 490. Which requirements must all be satisfied?",
+      "expected_source": "IT490",
+      "http_status": 200,
+      "expected_source_retrieved": true,
+      "result": {
+        "answer": "For IT\u202f490 the prerequisites are grouped as follows:\n\n1. **First group** \u2013 you must have completed **either CS\u202f113 or CS\u202f115**.  \n2. **Second group** \u2013 you must have completed **either IS\u202f331 or CS\u202f331**.  \n3. **Third group** \u2013 you must have completed **IT\u202f340**.\n\nAll three groups must be satisfied before enrolling in IT\u202f490\u3010IT490-C02\u3011.",
+        "sources": [
+          {
+            "chunk_id": "IT490-C02",
+            "source_id": "IT490",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 490 is a 3-credit course. Prerequisites: (CS 113 OR CS 115) AND (IS 331 OR CS 331) AND IT 340. Topics: Integration and distributed deployment of systems, databases, and applications.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.7154512
+          },
+          {
+            "chunk_id": "IT491-C02",
+            "source_id": "IT491",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 491 is a 3-credit course. Prerequisites: Senior standing. Restrictions: IT, IS, BIS, WIS, or HCI majors only. Credit for IT 491 cannot also count as credit for CS 491. Topics: Team research and implementation integrating earlier IT coursework.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.6693048
+          },
+          {
+            "chunk_id": "IT240-C02",
+            "source_id": "IT240",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 240 is a 3-credit course. Prerequisites: CS 113 or CS 115. Topics: Shell and Perl scripts for automating administration across operating systems.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.6007743
+          },
+          {
+            "chunk_id": "IT340-C02",
+            "source_id": "IT340",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 340 is a 3-credit course. Prerequisites: IT 120 or CS 356. Topics: Linux administration, users, backups, services, filesystems, and networks.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.59482384
+          },
+          {
+            "chunk_id": "IT201-C02",
+            "source_id": "IT201",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 201 is a 3-credit course. Prerequisites: CS 100 or CS 101 or CS 103 or CS 104 or CS 106 or CS 113 or CS 115 or BNFO 135 or BME 210 or SDET 101. Topics: Information presentation, interface usability, visual design, and multimedia.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.59260523
+          }
+        ],
+        "context": "[IT490-C02] ## Catalog summary\nIT 490 is a 3-credit course. Prerequisites: (CS 113 OR CS 115) AND (IS 331 OR CS 331) AND IT 340. Topics: Integration and distributed deployment of systems, databases, and applications.\n\n[IT491-C02] ## Catalog summary\nIT 491 is a 3-credit course. Prerequisites: Senior standing. Restrictions: IT, IS, BIS, WIS, or HCI majors only. Credit for IT 491 cannot also count as credit for CS 491. Topics: Team research and implementation integrating earlier IT coursework.\n\n[IT240-C02] ## Catalog summary\nIT 240 is a 3-credit course. Prerequisites: CS 113 or CS 115. Topics: Shell and Perl scripts for automating administration across operating systems.\n\n[IT340-C02] ## Catalog summary\nIT 340 is a 3-credit course. Prerequisites: IT 120 or CS 356. Topics: Linux administration, users, backups, services, filesystems, and networks.\n\n[IT201-C02] ## Catalog summary\nIT 201 is a 3-credit course. Prerequisites: CS 100 or CS 101 or CS 103 or CS 104 or CS 106 or CS 113 or CS 115 or BNFO 135 or BME 210 or SDET 101. Topics: Information presentation, interface usability, visual design, and multimedia.",
+        "embedding_model": "jina-embeddings-v5-text-nano",
+        "generation_model": "openai/gpt-oss-20b",
+        "synthetic": false
+      }
+    },
+    {
+      "question": "What standing and major restrictions does IT 491 list?",
+      "expected_source": "IT491",
+      "http_status": 200,
+      "expected_source_retrieved": true,
+      "result": {
+        "answer": "IT\u202f491 requires **senior standing** and is restricted to students who are majors in **IT, IS, BIS, WIS, or HCI**\u3010IT491-C02\u3011.",
+        "sources": [
+          {
+            "chunk_id": "IT491-C02",
+            "source_id": "IT491",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 491 is a 3-credit course. Prerequisites: Senior standing. Restrictions: IT, IS, BIS, WIS, or HCI majors only. Credit for IT 491 cannot also count as credit for CS 491. Topics: Team research and implementation integrating earlier IT coursework.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.656342
+          },
+          {
+            "chunk_id": "IT490-C02",
+            "source_id": "IT490",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 490 is a 3-credit course. Prerequisites: (CS 113 OR CS 115) AND (IS 331 OR CS 331) AND IT 340. Topics: Integration and distributed deployment of systems, databases, and applications.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.5014591
+          },
+          {
+            "chunk_id": "IT491-C01",
+            "source_id": "IT491",
+            "section": "IT 491 \u2014 IT Capstone Project",
+            "text": "# IT 491 \u2014 IT Capstone Project",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.43940812
+          },
+          {
+            "chunk_id": "IT490-C01",
+            "source_id": "IT490",
+            "section": "IT 490 \u2014 Systems Integration",
+            "text": "# IT 490 \u2014 Systems Integration",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.42505863
+          },
+          {
+            "chunk_id": "IT114-C02",
+            "source_id": "IT114",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 114 is a 3-credit course. Prerequisites: CS 113 or CS 115. Topics: Programming with data structures, search and sorting, recursion, and client/server sockets.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.41286907
+          }
+        ],
+        "context": "[IT491-C02] ## Catalog summary\nIT 491 is a 3-credit course. Prerequisites: Senior standing. Restrictions: IT, IS, BIS, WIS, or HCI majors only. Credit for IT 491 cannot also count as credit for CS 491. Topics: Team research and implementation integrating earlier IT coursework.\n\n[IT490-C02] ## Catalog summary\nIT 490 is a 3-credit course. Prerequisites: (CS 113 OR CS 115) AND (IS 331 OR CS 331) AND IT 340. Topics: Integration and distributed deployment of systems, databases, and applications.\n\n[IT491-C01] # IT 491 \u2014 IT Capstone Project\n\n[IT490-C01] # IT 490 \u2014 Systems Integration\n\n[IT114-C02] ## Catalog summary\nIT 114 is a 3-credit course. Prerequisites: CS 113 or CS 115. Topics: Programming with data structures, search and sorting, recursion, and client/server sockets.",
+        "embedding_model": "jina-embeddings-v5-text-nano",
+        "generation_model": "openai/gpt-oss-20b",
+        "synthetic": false
+      }
+    },
+    {
+      "question": "What does IT 230 cover about security?",
+      "expected_source": "IT230",
+      "http_status": 200,
+      "expected_source_retrieved": true,
+      "result": {
+        "answer": "IT\u202f230 covers the following security topics: security threats, cryptography, incident recovery, and network protection\u3010IT230-C02\u3011.",
+        "sources": [
+          {
+            "chunk_id": "IT230-C01",
+            "source_id": "IT230",
+            "section": "IT 230 \u2014 Computer and Network Security",
+            "text": "# IT 230 \u2014 Computer and Network Security",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.72590244
+          },
+          {
+            "chunk_id": "IT230-C02",
+            "source_id": "IT230",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 230 is a 3-credit course. Prerequisites: IT 120 or CS 356. Topics: Security threats, cryptography, incident recovery, and network protection.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.7220269
+          },
+          {
+            "chunk_id": "IT220-C02",
+            "source_id": "IT220",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 220 is a 3-credit course. Prerequisites: IT 120 or CS 356. Topics: Design, installation, performance, and security of wireless networks.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.5286525
+          },
+          {
+            "chunk_id": "IT302-C02",
+            "source_id": "IT302",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 302 is a 3-credit course. Prerequisites: IT 202 or IS 218. Topics: Advanced web applications, frontend frameworks, cloud backends, and NoSQL data.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.52778023
+          },
+          {
+            "chunk_id": "IT342-C02",
+            "source_id": "IT342",
+            "section": "Catalog summary",
+            "text": "## Catalog summary\nIT 342 is a 3-credit course. Prerequisites: IT 120. Topics: Cloud computing, storage, networking, IAM, billing, and security.",
+            "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+            "version": "2026-2027-accessed-2026-12-07",
+            "synthetic": false,
+            "accessed": "2026-12-07",
+            "model": "jina-embeddings-v5-text-nano",
+            "score": 0.51987314
+          }
+        ],
+        "context": "[IT230-C01] # IT 230 \u2014 Computer and Network Security\n\n[IT230-C02] ## Catalog summary\nIT 230 is a 3-credit course. Prerequisites: IT 120 or CS 356. Topics: Security threats, cryptography, incident recovery, and network protection.\n\n[IT220-C02] ## Catalog summary\nIT 220 is a 3-credit course. Prerequisites: IT 120 or CS 356. Topics: Design, installation, performance, and security of wireless networks.\n\n[IT302-C02] ## Catalog summary\nIT 302 is a 3-credit course. Prerequisites: IT 202 or IS 218. Topics: Advanced web applications, frontend frameworks, cloud backends, and NoSQL data.\n\n[IT342-C02] ## Catalog summary\nIT 342 is a 3-credit course. Prerequisites: IT 120. Topics: Cloud computing, storage, networking, IAM, billing, and security.",
+        "embedding_model": "jina-embeddings-v5-text-nano",
+        "generation_model": "openai/gpt-oss-20b",
+        "synthetic": false
+      }
+    }
+  ],
+  "review": "AI compared answers against the imported official-catalog paraphrases. IT 490 retained three required groups with OR inside the first two; IT 491 retained senior standing and allowed majors. All five queries retrieved their expected source.",
+  "browser_checks": {
+    "IT302_filter": "1 of 16 courses; Enter filled the IT 302 question",
+    "security_filter": "3 of 16 courses",
+    "unmatched_filter": "No matching course message visible",
+    "cleared_filter": "16 of 16 courses",
+    "phone_viewport_width": 390,
+    "phone_document_scroll_width": 390
+  },
+  "existing_course_retest": {
+    "question": "What are the prerequisites for IT 202?",
+    "result": {
+      "answer": "The prerequisites for IT\u202f202 are: CS\u202f100 OR CS\u202f113 OR CS\u202f115 OR a high\u2011level programming course approved by the department\u3010IT202-C02\u3011.",
+      "sources": [
+        {
+          "chunk_id": "IT202-C02",
+          "source_id": "IT202",
+          "section": "Catalog summary",
+          "text": "## Catalog summary\nIT 202 is a 3-credit course. Prerequisites: CS 100 OR CS 113 OR CS 115 OR a high-level programming course approved by the department. Topics: Web development using HTML, CSS, JavaScript, PHP, SQL, and hosting concepts.",
+          "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+          "version": "2026-2027-accessed-2026-12-07",
+          "synthetic": false,
+          "accessed": "2026-12-07",
+          "model": "jina-embeddings-v5-text-nano",
+          "score": 0.8026428
+        },
+        {
+          "chunk_id": "IT201-C02",
+          "source_id": "IT201",
+          "section": "Catalog summary",
+          "text": "## Catalog summary\nIT 201 is a 3-credit course. Prerequisites: CS 100 or CS 101 or CS 103 or CS 104 or CS 106 or CS 113 or CS 115 or BNFO 135 or BME 210 or SDET 101. Topics: Information presentation, interface usability, visual design, and multimedia.",
+          "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+          "version": "2026-2027-accessed-2026-12-07",
+          "synthetic": false,
+          "accessed": "2026-12-07",
+          "model": "jina-embeddings-v5-text-nano",
+          "score": 0.79681575
+        },
+        {
+          "chunk_id": "IT220-C02",
+          "source_id": "IT220",
+          "section": "Catalog summary",
+          "text": "## Catalog summary\nIT 220 is a 3-credit course. Prerequisites: IT 120 or CS 356. Topics: Design, installation, performance, and security of wireless networks.",
+          "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+          "version": "2026-2027-accessed-2026-12-07",
+          "synthetic": false,
+          "accessed": "2026-12-07",
+          "model": "jina-embeddings-v5-text-nano",
+          "score": 0.76001716
+        },
+        {
+          "chunk_id": "IT302-C02",
+          "source_id": "IT302",
+          "section": "Catalog summary",
+          "text": "## Catalog summary\nIT 302 is a 3-credit course. Prerequisites: IT 202 or IS 218. Topics: Advanced web applications, frontend frameworks, cloud backends, and NoSQL data.",
+          "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+          "version": "2026-2027-accessed-2026-12-07",
+          "synthetic": false,
+          "accessed": "2026-12-07",
+          "model": "jina-embeddings-v5-text-nano",
+          "score": 0.732396
+        },
+        {
+          "chunk_id": "IT240-C02",
+          "source_id": "IT240",
+          "section": "Catalog summary",
+          "text": "## Catalog summary\nIT 240 is a 3-credit course. Prerequisites: CS 113 or CS 115. Topics: Shell and Perl scripts for automating administration across operating systems.",
+          "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+          "version": "2026-2027-accessed-2026-12-07",
+          "synthetic": false,
+          "accessed": "2026-12-07",
+          "model": "jina-embeddings-v5-text-nano",
+          "score": 0.6969454
+        }
+      ],
+      "context": "[IT202-C02] ## Catalog summary\nIT 202 is a 3-credit course. Prerequisites: CS 100 OR CS 113 OR CS 115 OR a high-level programming course approved by the department. Topics: Web development using HTML, CSS, JavaScript, PHP, SQL, and hosting concepts.\n\n[IT201-C02] ## Catalog summary\nIT 201 is a 3-credit course. Prerequisites: CS 100 or CS 101 or CS 103 or CS 104 or CS 106 or CS 113 or CS 115 or BNFO 135 or BME 210 or SDET 101. Topics: Information presentation, interface usability, visual design, and multimedia.\n\n[IT220-C02] ## Catalog summary\nIT 220 is a 3-credit course. Prerequisites: IT 120 or CS 356. Topics: Design, installation, performance, and security of wireless networks.\n\n[IT302-C02] ## Catalog summary\nIT 302 is a 3-credit course. Prerequisites: IT 202 or IS 218. Topics: Advanced web applications, frontend frameworks, cloud backends, and NoSQL data.\n\n[IT240-C02] ## Catalog summary\nIT 240 is a 3-credit course. Prerequisites: CS 113 or CS 115. Topics: Shell and Perl scripts for automating administration across operating systems.",
+      "embedding_model": "jina-embeddings-v5-text-nano",
+      "generation_model": "openai/gpt-oss-20b",
+      "synthetic": false
+    }
+  }
+}

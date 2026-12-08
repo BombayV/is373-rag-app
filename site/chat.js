@@ -102,3 +102,16 @@ form.addEventListener('submit', async event => {
     buttonLabel.textContent = 'Find an answer';
   }
 });
+
+const courseSearch = document.querySelector('#course-search');
+courseSearch.addEventListener('input', () => {
+  const search = courseSearch.value.toLowerCase().replace(/\s+/g, '');
+  let visible = 0;
+  courseButtons.forEach(button => {
+    const text = button.textContent.toLowerCase().replace(/\s+/g, '');
+    button.hidden = !text.includes(search);
+    if (!button.hidden) visible += 1;
+  });
+  document.querySelector('#course-list-count').textContent = visible + ' of ' + courseButtons.length + ' courses';
+  document.querySelector('#no-courses').hidden = visible !== 0;
+});

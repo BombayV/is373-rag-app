@@ -75,3 +75,9 @@ The final page links both individual articles and the live projects. AI drafted 
 On December 7 the learner requested an improved interface and graphics representing the app. AI implemented a dark green responsive workspace with four selectable course cards, a catalog-to-passage-to-answer illustration, a source-card empty state, loading/error states, the submitted question, and expandable real retrieved passages. The first passage opens automatically; citations open the original catalog in a separate tab. Scope and provider privacy information remain visible or expandable.
 
 [UI checks](ui-update-checks.json) record an actual hosted IT 202 query and keyboard/mobile checks. This is AI implementation and testing, with classmate review still pending. The illustrations explain the flow and do not display simulated live results.
+
+## Expanded course collection
+
+On December 7, the learner requested more recognizable courses. AI chose to expand the existing IT scope from 4 to 16 courses using the official NJIT IT catalog, rechecked that day. Current courses are IT 101, 114, 120, 201, 202, 220, 230, 240, 265, 266, 270, 302, 340, 342, 490, and 491. Each summary retains credit count, prerequisite logic, applicable restrictions, source date, and a content hash. The course browser filters by code, title, and topics.
+
+[Actual expanded import and stored chunk](expanded-import.json) · [Five actual query traces](expanded-course-checks.json). The import produced 48 chunks. All five public queries retrieved their expected source, including IT 490 prerequisite groups and IT 491 standing/major restrictions. These are AI checks. Earlier 4-course and 12-chunk evidence above is historical. The expanded catalog still does not include live seats, personal academic records, or every NJIT department.

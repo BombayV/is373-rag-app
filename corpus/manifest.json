@@ -5,11 +5,11 @@
     "path": "corpus/njit-it-101.md",
     "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
     "author": "Project AI paraphrase of NJIT catalog",
-    "version": "2026-2027-accessed-2026-11-29",
-    "date": "2026-11-29",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
     "permission": "Short attributed paraphrase with original source link; no full catalog copy",
     "kind": "catalog-summary",
-    "sha256": "61b6ac6dff9b8659df7bbae2d0224fb3d429a26901c1362bb7cecaa21109e6dd"
+    "sha256": "d4e00d58891ba41337758283fe144fe40028935f049e6ecc6b6710ddc0a7e179"
   },
   {
     "id": "IT114",
@@ -17,11 +17,11 @@
     "path": "corpus/njit-it-114.md",
     "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
     "author": "Project AI paraphrase of NJIT catalog",
-    "version": "2026-2027-accessed-2026-11-29",
-    "date": "2026-11-29",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
     "permission": "Short attributed paraphrase with original source link; no full catalog copy",
     "kind": "catalog-summary",
-    "sha256": "e0e1450cc733cc8384828091d6b074a24ac27a0a67c163e60cd67796f1f4faa1"
+    "sha256": "9b62094237825420c42cf30bb2a71becccae09c35c40081ab574033afa738eb7"
   },
   {
     "id": "IT120",
@@ -29,11 +29,23 @@
     "path": "corpus/njit-it-120.md",
     "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
     "author": "Project AI paraphrase of NJIT catalog",
-    "version": "2026-2027-accessed-2026-11-29",
-    "date": "2026-11-29",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
     "permission": "Short attributed paraphrase with original source link; no full catalog copy",
     "kind": "catalog-summary",
-    "sha256": "623202a7f1333755372a58754a0db130f16a70e9c70c5baa5bba4d214240bc9e"
+    "sha256": "d8da7c8cd5e780b7e460f386390b05f7823d6097a6a8623fcaba6f472d1b974d"
+  },
+  {
+    "id": "IT201",
+    "title": "IT 201 \u2014 Information Design Techniques",
+    "path": "corpus/njit-it-201.md",
+    "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+    "author": "Project AI paraphrase of NJIT catalog",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
+    "permission": "Short attributed paraphrase with original source link; no full catalog copy",
+    "kind": "catalog-summary",
+    "sha256": "3437bb824bf6b5d95f71764c5a8322cb26dbe642a71bc6d958983226b6ea5086"
   },
   {
     "id": "IT202",
@@ -41,10 +53,142 @@
     "path": "corpus/njit-it-202.md",
     "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
     "author": "Project AI paraphrase of NJIT catalog",
-    "version": "2026-2027-accessed-2026-11-29",
-    "date": "2026-11-29",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
     "permission": "Short attributed paraphrase with original source link; no full catalog copy",
     "kind": "catalog-summary",
-    "sha256": "cf28a586721aa7d5c6305675a2c4b39e955b4d4d5411796032341614b0bc97f7"
+    "sha256": "1825414683189e8ad703d968891d77246c2a7d41ad08e4155dff3a1fc25fca57"
+  },
+  {
+    "id": "IT220",
+    "title": "IT 220 \u2014 Wireless Networks",
+    "path": "corpus/njit-it-220.md",
+    "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+    "author": "Project AI paraphrase of NJIT catalog",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
+    "permission": "Short attributed paraphrase with original source link; no full catalog copy",
+    "kind": "catalog-summary",
+    "sha256": "42755e8c96b290e960b4fcf1ec7512462fc824b4f63f97bff8cae56e581b0cf8"
+  },
+  {
+    "id": "IT230",
+    "title": "IT 230 \u2014 Computer and Network Security",
+    "path": "corpus/njit-it-230.md",
+    "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+    "author": "Project AI paraphrase of NJIT catalog",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
+    "permission": "Short attributed paraphrase with original source link; no full catalog copy",
+    "kind": "catalog-summary",
+    "sha256": "8988e1d14657cb78e071a35518af7682c05f5fb2daac1b168dee03b688fa61ef"
+  },
+  {
+    "id": "IT240",
+    "title": "IT 240 \u2014 Scripting for System Administration",
+    "path": "corpus/njit-it-240.md",
+    "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+    "author": "Project AI paraphrase of NJIT catalog",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
+    "permission": "Short attributed paraphrase with original source link; no full catalog copy",
+    "kind": "catalog-summary",
+    "sha256": "96394ce25fb81a700ba2af4393dba23d6c0cd217636025aecd1f08974a2052b9"
+  },
+  {
+    "id": "IT265",
+    "title": "IT 265 \u2014 Game Architecture and Design",
+    "path": "corpus/njit-it-265.md",
+    "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+    "author": "Project AI paraphrase of NJIT catalog",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
+    "permission": "Short attributed paraphrase with original source link; no full catalog copy",
+    "kind": "catalog-summary",
+    "sha256": "84e26bba3e7428773d7b998dddd0bdffb7bc0090e4f1585f28676db43c8e10cb"
+  },
+  {
+    "id": "IT266",
+    "title": "IT 266 \u2014 Game Modification Development",
+    "path": "corpus/njit-it-266.md",
+    "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+    "author": "Project AI paraphrase of NJIT catalog",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
+    "permission": "Short attributed paraphrase with original source link; no full catalog copy",
+    "kind": "catalog-summary",
+    "sha256": "05ac774e4e3adcf9527b4873d5e59ebf064a060b41909f5531fb31da281b15ca"
+  },
+  {
+    "id": "IT270",
+    "title": "IT 270 \u2014 3D Modeling and Animation",
+    "path": "corpus/njit-it-270.md",
+    "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+    "author": "Project AI paraphrase of NJIT catalog",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
+    "permission": "Short attributed paraphrase with original source link; no full catalog copy",
+    "kind": "catalog-summary",
+    "sha256": "82e6b714cec4fc6f1b0c7dd388afab08df68d67a33938e672cfed7c4a8878668"
+  },
+  {
+    "id": "IT302",
+    "title": "IT 302 \u2014 Advanced Internet Applications",
+    "path": "corpus/njit-it-302.md",
+    "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+    "author": "Project AI paraphrase of NJIT catalog",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
+    "permission": "Short attributed paraphrase with original source link; no full catalog copy",
+    "kind": "catalog-summary",
+    "sha256": "fccc0d8610ed5c3e4e6d5f7cf57155575da54958ed09959ccda0cdcbd6a57ab8"
+  },
+  {
+    "id": "IT340",
+    "title": "IT 340 \u2014 Introduction to System Administration",
+    "path": "corpus/njit-it-340.md",
+    "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+    "author": "Project AI paraphrase of NJIT catalog",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
+    "permission": "Short attributed paraphrase with original source link; no full catalog copy",
+    "kind": "catalog-summary",
+    "sha256": "aac352eb3330ced698f412e003a7e722f1c5a000b5b14ab4f18c592ef045e084"
+  },
+  {
+    "id": "IT342",
+    "title": "IT 342 \u2014 Cloud Administration",
+    "path": "corpus/njit-it-342.md",
+    "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+    "author": "Project AI paraphrase of NJIT catalog",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
+    "permission": "Short attributed paraphrase with original source link; no full catalog copy",
+    "kind": "catalog-summary",
+    "sha256": "ec2414d4a6a81595aceec07e178fc5b60da8b16bb3ba6224eecf0ce039c88c02"
+  },
+  {
+    "id": "IT490",
+    "title": "IT 490 \u2014 Systems Integration",
+    "path": "corpus/njit-it-490.md",
+    "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+    "author": "Project AI paraphrase of NJIT catalog",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
+    "permission": "Short attributed paraphrase with original source link; no full catalog copy",
+    "kind": "catalog-summary",
+    "sha256": "cedbd1c9778d3f76d5b02bd19d39e85fb21582773535d59dbe971c1b73c9d24d"
+  },
+  {
+    "id": "IT491",
+    "title": "IT 491 \u2014 IT Capstone Project",
+    "path": "corpus/njit-it-491.md",
+    "origin": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+    "author": "Project AI paraphrase of NJIT catalog",
+    "version": "2026-2027-accessed-2026-12-07",
+    "date": "2026-12-07",
+    "permission": "Short attributed paraphrase with original source link; no full catalog copy",
+    "kind": "catalog-summary",
+    "sha256": "fe9ae0670e9b34f8a9879704e96b5e3fd0e846ee321dcda6be33a32757206e1c"
   }
 ]

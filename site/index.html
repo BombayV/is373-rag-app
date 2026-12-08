@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Explore four NJIT IT courses with answers grounded in catalog summaries and visible source passages.">
+  <meta name="description" content="Explore 16 NJIT IT courses with answers grounded in catalog summaries and visible source passages.">
   <title>NJIT Course Planner</title>
-  <link rel="stylesheet" href="/style.css?v=workspace-20261207b">
-  <script src="/chat.js?v=workspace-20261207b" defer>
+  <link rel="stylesheet" href="/style.css?v=courses-20261207">
+  <script src="/chat.js?v=courses-20261207" defer>
 </script>
 </head>
 <body>
@@ -41,7 +41,7 @@
 </h1>
 <p class="intro">Find the topics, credits, and listed prerequisites behind your next question. Every answer comes with the passages that informed it.</p>
 <a class="primary-link" href="#workspace">Explore the catalog</a>
-<p class="scope">Four IT courses · 2026–2027 catalog · Checked Nov 29, 2026</p>
+<p class="scope">16 IT courses · 2026–2027 catalog · Checked Dec 7, 2026</p>
 </div>
 <figure class="answer-map" aria-label="Illustration of catalog passages becoming a cited answer">
 <div class="map-grid" aria-hidden="true">
@@ -97,32 +97,108 @@
 <h2>Meet the courses</h2>
 <p>Choose a course to start a question.</p>
 </div>
+<label class="course-search-label" for="course-search">Find a course</label>
+<input id="course-search" type="search" placeholder="Course code or topic" aria-describedby="course-list-count">
+<p id="course-list-count" role="status">16 courses</p>
 <div class="course-list">
-<button type="button" class="course-card" data-question="What does IT 101 cover, and how many credits is it?">
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 101?">
 <span class="course-code">IT 101 <span>3 credits</span>
 </span>
-<strong>Introduction to IT</strong>
-<span>Computing foundations</span>
+<strong>Introduction to Information Technology</strong>
+<span>Computing hardware, operating systems, networking, databases, and web foundations.</span>
 </button>
-<button type="button" class="course-card" data-question="What are the prerequisites for IT 114, and what does it cover?">
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 114?">
 <span class="course-code">IT 114 <span>3 credits</span>
 </span>
-<strong>Advanced Programming</strong>
-<span>Data structures & client/server</span>
+<strong>Advanced Programming for Information Technology</strong>
+<span>Programming with data structures, search and sorting, recursion, and client/server sockets.</span>
 </button>
-<button type="button" class="course-card" data-question="What does IT 120 cover about networking?">
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 120?">
 <span class="course-code">IT 120 <span>3 credits</span>
 </span>
-<strong>Network Technology</strong>
-<span>Networks, protocols & TCP/IP</span>
+<strong>Introduction to Network Technology</strong>
+<span>Network hardware, OSI layers, wired and wireless networking, and TCP/IP.</span>
 </button>
-<button type="button" class="course-card" data-question="What are the prerequisites for IT 202?">
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 201?">
+<span class="course-code">IT 201 <span>3 credits</span>
+</span>
+<strong>Information Design Techniques</strong>
+<span>Information presentation, interface usability, visual design, and multimedia.</span>
+</button>
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 202?">
 <span class="course-code">IT 202 <span>3 credits</span>
 </span>
 <strong>Internet Applications</strong>
-<span>Web languages & databases</span>
+<span>Web development using HTML, CSS, JavaScript, PHP, SQL, and hosting concepts.</span>
+</button>
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 220?">
+<span class="course-code">IT 220 <span>3 credits</span>
+</span>
+<strong>Wireless Networks</strong>
+<span>Design, installation, performance, and security of wireless networks.</span>
+</button>
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 230?">
+<span class="course-code">IT 230 <span>3 credits</span>
+</span>
+<strong>Computer and Network Security</strong>
+<span>Security threats, cryptography, incident recovery, and network protection.</span>
+</button>
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 240?">
+<span class="course-code">IT 240 <span>3 credits</span>
+</span>
+<strong>Scripting for System Administration</strong>
+<span>Shell and Perl scripts for automating administration across operating systems.</span>
+</button>
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 265?">
+<span class="course-code">IT 265 <span>3 credits</span>
+</span>
+<strong>Game Architecture and Design</strong>
+<span>Game design principles and development methods.</span>
+</button>
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 266?">
+<span class="course-code">IT 266 <span>3 credits</span>
+</span>
+<strong>Game Modification Development</strong>
+<span>Game-engine modification and game programming with C.</span>
+</button>
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 270?">
+<span class="course-code">IT 270 <span>3 credits</span>
+</span>
+<strong>3D Modeling and Animation</strong>
+<span>Creating, texturing, rigging, and animating 3D models.</span>
+</button>
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 302?">
+<span class="course-code">IT 302 <span>3 credits</span>
+</span>
+<strong>Advanced Internet Applications</strong>
+<span>Advanced web applications, frontend frameworks, cloud backends, and NoSQL data.</span>
+</button>
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 340?">
+<span class="course-code">IT 340 <span>3 credits</span>
+</span>
+<strong>Introduction to System Administration</strong>
+<span>Linux administration, users, backups, services, filesystems, and networks.</span>
+</button>
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 342?">
+<span class="course-code">IT 342 <span>3 credits</span>
+</span>
+<strong>Cloud Administration</strong>
+<span>Cloud computing, storage, networking, IAM, billing, and security.</span>
+</button>
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 490?">
+<span class="course-code">IT 490 <span>3 credits</span>
+</span>
+<strong>Systems Integration</strong>
+<span>Integration and distributed deployment of systems, databases, and applications.</span>
+</button>
+<button type="button" class="course-card" data-question="What are the prerequisites and main topics for IT 491?">
+<span class="course-code">IT 491 <span>3 credits</span>
+</span>
+<strong>IT Capstone Project</strong>
+<span>Team research and implementation integrating earlier IT coursework.</span>
 </button>
 </div>
+<p id="no-courses" hidden>No matching course in this collection.</p>
 <a class="catalog-link" href="https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/" target="_blank" rel="noopener noreferrer">Open the official catalog</a>
 </aside>
 <div class="question-panel">
@@ -135,7 +211,7 @@
 <textarea id="question" name="question" minlength="3" maxlength="2000" required placeholder="What are the prerequisites for IT 202?" aria-describedby="question-help">
 </textarea>
 <div class="form-bottom">
-<p id="question-help">Ask about these four courses. Leave personal records out.</p>
+<p id="question-help">Ask about the courses in this collection. Leave personal records out.</p>
 <button class="submit-button" type="submit">
 <span class="button-label">Find an answer</span>
 <span class="button-arrow" aria-hidden="true">↗</span>
@@ -184,7 +260,7 @@
 <section class="boundaries" aria-label="Scope and privacy">
 <div>
 <h2>A starting point for planning</h2>
-<p>The collection covers IT 101, IT 114, IT 120, and IT 202. Live sections, available seats, transcripts, and degree audits require other sources. Confirm your registration eligibility with an NJIT advisor.</p>
+<p>The collection covers 16 selected IT courses, from IT 101 through IT 491. Use the course filter to see which ones are included. Live sections, available seats, transcripts, and degree audits require other sources. Confirm your registration eligibility with an NJIT advisor.</p>
 </div>
 <details>
 <summary>How this app uses your question</summary>

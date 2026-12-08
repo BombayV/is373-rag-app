@@ -1,0 +1,26 @@
+{
+  "source_count": 16,
+  "chunk_count": 48,
+  "collection": "njit_it_jina5nano_768_v1_c5d97632a8b5",
+  "signature": "470c6623c69a6231d92bf52e7a074788f385696ea6438c75a8f26c1c9d9746b1",
+  "imported_at": "2026-12-08T04:23:17Z",
+  "points_count": 48,
+  "payload": {
+    "chunk_id": "IT202-C02",
+    "source_id": "IT202",
+    "section": "Catalog summary",
+    "text": "## Catalog summary\nIT 202 is a 3-credit course. Prerequisites: CS 100 OR CS 113 OR CS 115 OR a high-level programming course approved by the department. Topics: Web development using HTML, CSS, JavaScript, PHP, SQL, and hosting concepts.",
+    "url": "https://catalog.njit.edu/undergraduate/computing-sciences/information-technology/",
+    "version": "2026-2027-accessed-2026-12-07",
+    "synthetic": false,
+    "accessed": "2026-12-07",
+    "model": "jina-embeddings-v5-text-nano"
+  },
+  "vector_dimensions": 768,
+  "first_four_dimensions": [
+    -0.106275946,
+    0.019858258,
+    0.08381557,
+    0.023008198
+  ]
+}
