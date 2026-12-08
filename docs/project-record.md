@@ -69,3 +69,9 @@ AI performed these operations and drafted this record. The learner previously re
 [Final submission page](https://portfolio.bombayv.com/final.html) · [RAG app article](https://portfolio.bombayv.com/articles/course-planner.html) · [Individual review request](https://github.com/BombayV/is373-rag-app/issues/2).
 
 The final page links both individual articles and the live projects. AI drafted the articles from existing records and actual checks. The learner confirmed on December 7 that no classmate has reviewed either individual project; Jiyeon is working on the group project. Individual peer review remains pending. Existing owner sidebar feedback and AI prerequisite checks remain accurately attributed. Group runtime implementation is still planned.
+
+## Course planner UI update
+
+On December 7 the learner requested an improved interface and graphics representing the app. AI implemented a dark green responsive workspace with four selectable course cards, a catalog-to-passage-to-answer illustration, a source-card empty state, loading/error states, the submitted question, and expandable real retrieved passages. The first passage opens automatically; citations open the original catalog in a separate tab. Scope and provider privacy information remain visible or expandable.
+
+[UI checks](ui-update-checks.json) record an actual hosted IT 202 query and keyboard/mobile checks. This is AI implementation and testing, with classmate review still pending. The illustrations explain the flow and do not display simulated live results.
