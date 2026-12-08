@@ -63,3 +63,9 @@ Laptop checks cover Python compilation, unique source IDs, and manifest hashes. 
 AI performed these operations and drafted this record. The learner previously reported testing the course planner successfully at Review 2. A new learner release interpretation remains pending. Next: inspect an answer and its citation and report whether its limitation is clear.
 
 [CI for release code 1b4bef2](https://github.com/BombayV/is373-rag-app/actions/runs/46350970095) passed boundary tests and image build. The hosted prerequisite retest expresses the options in one sentence joined by “or.”
+
+## Final demo
+
+[Final submission page](https://portfolio.bombayv.com/final.html) · [RAG app article](https://portfolio.bombayv.com/articles/course-planner.html) · [Individual review request](https://github.com/BombayV/is373-rag-app/issues/2).
+
+The final page links both individual articles and the live projects. AI drafted the articles from existing records and actual checks. The learner confirmed on December 7 that no classmate has reviewed either individual project; Jiyeon is working on the group project. Individual peer review remains pending. Existing owner sidebar feedback and AI prerequisite checks remain accurately attributed. Group runtime implementation is still planned.
